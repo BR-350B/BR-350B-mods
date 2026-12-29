@@ -1,0 +1,155 @@
+{
+  "site": {
+    "name": "BR-350B 的模组站",
+    "brand": "BR-350B 的模组站",
+    "brand_icon": "ETS2",
+    "caption": "",
+    "eyebrow": "BR-350B · EURO TRUCK SIMULATOR 2",
+    "hero_title": "模组更新，一站直达",
+    "hero_sub": "同步我的 B 站动态 · 发布模组更新与下载合集",
+    "description": "同步我的 B 站动态，集中发布 Euro Truck Simulator 2 模组的更新资讯、版本说明与下载链接。最新版、历史版和安装教程都在这儿，不用再翻动态找网盘。",
+    "bilibili_url": "https://space.bilibili.com/3546655144020085",
+    "bilibili_label": "关注我的 B 站动态",
+    "github_url": "",
+    "steam_workshop": "https://steamcommunity.com/id/br-350b/myworkshopfiles/?appid=227300",
+    "contact_email": "BR-350B@outlook.com",
+    "footer": "BR-350B · 同步 B 站动态的欧卡 2 玩家模组站 · 与 SCS Software 无关",
+    "about": "本站是 BR-350B 的个人欧卡模组发布页，同步我的 B 站动态，集中整理模组更新说明、适配版本与下载链接。最新版、历史版和安装教程都放在这里，不用再翻动态找链接。所有模组均为玩家自制分享，与 SCS Software 官方无关。"
+  },
+  "authors": [
+    {
+      "name": "BR-350B",
+      "url": "https://space.bilibili.com/3546655144020085"
+    }
+  ],
+  "mods": [
+    {
+      "slug": "the-eastern-steppe-zh",
+      "author": "BR-350B",
+      "title": "The Eastern Steppe 中文本地化",
+      "subtitle": "v1.0 补丁",
+      "category": "汉化补丁",
+      "ets2_version": "1.62",
+      "dlc_required": "与原地图 The Eastern Steppe 要求一致",
+      "load_order": "把这个模组放在 The Eastern Steppe 的上面",
+      "description": "为 The Eastern Steppe 1.0 – 1.0.1 制作的汉化插件，包含对两座城市与一个国名的汉化。",
+      "cover": "cover-steppe.png",
+      "highlights": [
+        "适配 The Eastern Steppe 1.0 – 1.0.1",
+        "两座城市与一个国名汉化",
+        "适配 ETS2 1.62"
+      ],
+      "releases": [
+        {
+          "version": "v1.0",
+          "date": "2026-12-18",
+          "notes": "对 The Eastern Steppe v1.0.x 的支持。",
+          "download": "https://br-350b.lanzoue.com/iUtXL4k9suzc",
+          "password": "8q1u",
+          "mirrors": [
+            {
+              "label": "truckymods 下载",
+              "url": "https://truckymods.io/euro-truck-simulator-2/map-patches/the-eastern-steppe-chinese-localization-996014"
+            }
+          ]
+        }
+      ],
+      "caution": "需要下载 The Eastern Steppe。\n把这个模组放在 The Eastern Steppe 的上面。",
+      "requires": "下载 The Eastern Steppe",
+      "requires_url": "https://truckymods.io/euro-truck-simulator-2/maps/the-eastern-steppe-146179",
+      "requires_author": "Adammm.LN"
+    },
+    {
+      "slug": "z23-man-lions-coach",
+      "author": "BR-350B",
+      "title": "碧蓝航线 Z23 MAN Lion's Coach 涂装",
+      "category": "客车涂装",
+      "dlc_required": "Coaches DLC",
+      "requires": "Coaches DLC",
+      "description": "碧蓝航线 Z23 涂装，支持 MAN Lion's Coach 12.1m / 13.9m 车型（需 Coaches DLC）。",
+      "intro": "碧蓝航线 Z23 涂装，支持 MAN Lion's Coach 12.1m / 13.9m 车型（需 Coaches DLC）。",
+      "cover": "ws-man-z23.jpg",
+      "highlights": [
+        "MAN Lion's Coach",
+        "Z23 主题涂装"
+      ],
+      "steam_workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865051461",
+      "caution": "需要 Coaches DLC。\n仅适配 MAN Lion's Coach 12.1m / 13.9m。",
+      "releases": [
+        {
+          "version": "v1.0",
+          "date": "2026-12-28",
+          "notes": "第一个版本",
+          "download": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865051461"
+        }
+      ],
+      "hide_merged_panel": true
+    },
+    {
+      "slug": "apple-maps-gps-colours",
+      "author": "BR-350B",
+      "title": "Apple Maps GPS Colours for world background map",
+      "category": "界面美化",
+      "ets2_version": "1.62.x",
+      "description": "将 ETS2 GPS 配色改为苹果地图风格，支持多款世界背景地图模组（v1.4，适配 1.62.x / ProMods 2.85）。",
+      "intro": "Apple Maps colours for your ETS2 GPS.\n为 ETS2 世界地图背景与 GPS 换上苹果地图配色，支持地图模组。当前版本 v1.4，适配 ETS2 1.62.x / ProMods 2.85。\n非官方同人模组，与 Apple Inc. 无关。",
+      "requires": "背景地图三选一",
+      "cover": "ws-apple-gps.jpg",
+      "highlights": [
+        "Apple Maps 配色",
+        "支持地图模组"
+      ],
+      "steam_workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850515853",
+      "caution": "加载顺序（从上到下）：\n1. 本模组（Apple Maps GPS Colours）\n2. 背景地图（background）\n3. 地图模组（Map Mods）\n支持背景：ETS2 Global Background Map、Allan's World Background Map、Colored World Map For Promods。",
+      "releases": [
+        {
+          "version": "v1.4",
+          "date": "2026-12-08",
+          "notes": "适配 ETS2 1.62.x / ProMods 2.85，支持多款世界背景地图模组。",
+          "download": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850515853"
+        }
+      ],
+      "requires_label": "需要的前置地图",
+      "requires_options": [
+        {
+          "label": "Allan's World Background Map",
+          "url": "https://truckymods.io/user/442792#projects"
+        },
+        {
+          "label": "LeoBMods 背景地图",
+          "url": "https://www.leobmods.net/ets2mods"
+        },
+        {
+          "label": "Colored World Map For ProMods",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3701110577"
+        }
+      ]
+    },
+    {
+      "slug": "volvo9700-z23-skin",
+      "author": "BR-350B",
+      "title": "碧蓝航线 Z23 Volvo 9700 涂装",
+      "category": "客车涂装",
+      "dlc_required": "Coaches DLC",
+      "requires": "Coaches DLC",
+      "description": "碧蓝航线 Z23 涂装，支持 Volvo 9700 DD 车型（需 Coaches DLC）。",
+      "intro": "碧蓝航线 Z23 涂装，支持 Volvo 9700 DD 车型（需 Coaches DLC）。",
+      "cover": "ws-volvo-z23.jpg",
+      "highlights": [
+        "Volvo 9700 DD",
+        "Z23 主题涂装"
+      ],
+      "steam_workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842917058",
+      "caution": "需要 Coaches DLC。\n本涂装仅适用于 Volvo 9700 DD。",
+      "releases": [
+        {
+          "version": "v1.0",
+          "date": "2026-11-20",
+          "notes": "第一个版本",
+          "download": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842917058"
+        }
+      ],
+      "hide_merged_panel": true
+    }
+  ]
+}
