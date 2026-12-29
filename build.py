@@ -143,9 +143,7 @@ def document(title, main, site, description="", root="./"):
   <a class="brand" href="{root}index.html"><span aria-hidden="true" class="brand-icon">{brand_icon}</span><span>{brand}</span>{caption_html}</a>
   <nav aria-label="主要导航"><a href="{root}index.html">首页</a><a href="{root}mods.html">全部模组</a><a href="{root}about.html">关于</a>{github_link}</nav>
 </div></header>"""
-    footer_credit = site.get("footer_credit", "").strip()
-    credit_html = f'<p class="credit">{escape(footer_credit)}</p>' if footer_credit else ""
-    footer = f'<footer class="site-footer"><div class="wrap">{footer_text}<p class="credit">Powered by GitHub Pages</p>{credit_html}</div></footer>'
+    footer = f'<footer class="site-footer"><div class="wrap">{footer_text}<p class="credit">Powered by GitHub Pages</p></div></footer>'
     script = """
 <script>
 document.addEventListener('click', function (e) {
@@ -254,10 +252,12 @@ def about_page(catalog, site):
         f'<p class="about-contact">联系邮箱：<a class="text-link" href="mailto:{escape(contact_email)}">{escape(contact_email)}</a></p>'
         if contact_email else ""
     )
+    thanks = (site.get("about_thanks") or "").strip()
+    thanks_html = f'<p class="about-contact">{escape(thanks)}</p>' if thanks else ""
     return document("关于", f"""
 <main id="content" class="wrap subpage about-page">
   <div class="page-head"><h1>关于本站</h1></div>
-  <div class="about-box about-card">{paragraphs}{link_html}{email_html}</div>
+  <div class="about-box about-card">{paragraphs}{link_html}{email_html}{thanks_html}</div>
 </main>""", site)
 
 
