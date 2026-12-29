@@ -143,7 +143,9 @@ def document(title, main, site, description="", root="./"):
   <a class="brand" href="{root}index.html"><span aria-hidden="true" class="brand-icon">{brand_icon}</span><span>{brand}</span>{caption_html}</a>
   <nav aria-label="主要导航"><a href="{root}index.html">首页</a><a href="{root}mods.html">全部模组</a><a href="{root}about.html">关于</a>{github_link}</nav>
 </div></header>"""
-    footer = f'<footer class="site-footer"><div class="wrap">{footer_text}<p class="credit">Powered by GitHub Pages</p></div></footer>'
+    footer_credit = site.get("footer_credit", "").strip()
+    credit_html = f'<p class="credit">{escape(footer_credit)}</p>' if footer_credit else ""
+    footer = f'<footer class="site-footer"><div class="wrap">{footer_text}<p class="credit">Powered by GitHub Pages</p>{credit_html}</div></footer>'
     script = """
 <script>
 document.addEventListener('click', function (e) {
