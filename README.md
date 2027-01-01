@@ -70,10 +70,15 @@ python build.py
 | `about` | 首页底部「关于本站」区块的文字（页面上的「关于」按钮会跳到这里） |
 | `bilibili_url` / `bilibili_label` | 你的 B 站个人空间链接（右上角导航出现「B 站动态」，首页右侧出现关注按钮）/ 按钮文字；请把示例 `https://space.bilibili.com/` 后面补上你的真实 UID |
 | `github_url` | 你的 GitHub 仓库地址（右上角导航出现 GitHub 链接；留空 `""` 不显示） |
-| `steam_workshop` | 首页右侧「创意工坊」按钮的跳转链接（填你的创意工坊合集或个人作品页；留空则默认跳到欧卡 2 官方创意工坊） |
-| `contact_email` | 联系邮箱（显示在「关于」页面底部，点击可唤起邮件客户端；留空 `""` 不显示） |
+| `steam_workshop` | 「关于」页 Steam 联系卡与全站页脚 Steam 图标的跳转链接（首页右侧菜单已改为浏览模组 / 获取组合 / 关于本站） |
+| `brand_logo` | 左上角站点 Logo 图片文件名（选填；留空 `""` 时使用 `brand_icon` 文字标） |
+| `contact_email` | 联系邮箱（「关于」页联系卡和全站页脚图标按钮，点击可唤起邮件客户端；留空 `""` 不显示） |
+| `discord` / `discord_url` | Discord 用户名（用于显示与一键复制 ID）/ Discord 邀请链接（选填；填上后「关于」页卡片和页脚图标会自动变成可跳转的超链接） |
+| `trucky_id` / `trucky_url` | TruckyMods 用户名（显示与一键复制）/ TruckyMods 主页链接（选填，补链接后自动出现跳转按钮和页脚超链接） |
 
 通用安装说明改 `"quick_start"` 段里的 `title`、`game_version`、`steps`（数组里每一条是一步）、`note`（底部黄色小提示）。
+
+**组合排序独立页（不属于 Mod 列表）**：在 `catalog.json` 里与 `"mods"` 平级的 `"combo"` 字段用于维护「组合排序」专区（排序总表/地图组合项目）。填入后会在首页「全部 Mod」上方生成组合排序横幅、顶部导航出现「组合排序」入口，并单独生成 `combo.html` 页面；不需要时把 `"combo"` 整段删掉（或设为 `null`）即可。字段：`title`（标题）、`subtitle`（副标题）、`version` / `ets2_version`（版本标签）、`cover`（`assets/` 内封面图）、`description`（简介）、`intro`（详细介绍，支持 `\n` 换行）、`url` / `url_label`（排序表链接与按钮文字）、`highlights`（短标签数组）、`dlc_required` 与 `caution`（DLC 与使用注意事项）。
 
 ### 2. 添加 / 删除 / 修改一个 Mod
 

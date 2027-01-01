@@ -2,7 +2,8 @@
   "site": {
     "name": "BR-350B 的模组站",
     "brand": "BR-350B 的模组站",
-    "brand_icon": "ETS2",
+    "brand_icon": "БР-\n350Б",
+    "brand_logo": "",
     "caption": "",
     "eyebrow": "BR-350B · EURO TRUCK SIMULATOR 2",
     "hero_title": "模组更新，一站直达",
@@ -13,6 +14,10 @@
     "github_url": "",
     "steam_workshop": "https://steamcommunity.com/id/br-350b/myworkshopfiles/?appid=227300",
     "contact_email": "BR-350B@outlook.com",
+    "discord": "br350b",
+    "discord_url": "https://discord.com/users/1519993883361017996",
+    "trucky_id": "APHEBC BR-350B",
+    "trucky_url": "https://truckymods.io/user/516752",
     "footer": "BR-350B · 同步 B 站动态的欧卡 2 玩家模组站 · 与 SCS Software 无关",
     "about_thanks": "特别鸣谢：感谢 Kimi K3.2 Flash 全程制作上传这个网站，并且忍受我的神人情绪，值得赞扬！",
     "about": "本站是 BR-350B 的个人欧卡模组发布页，同步我的 B 站动态，集中整理模组更新说明、适配版本与下载链接。最新版、历史版和安装教程都放在这里，不用再翻动态找链接。所有模组均为玩家自制分享，与 SCS Software 官方无关。"
@@ -23,6 +28,43 @@
       "url": "https://space.bilibili.com/3546655144020085"
     }
   ],
+  "combo": {
+    "title": "BR-350B 全球组合地图",
+    "subtitle": "BR-350B's COMBO",
+    "version": "1.62.3",
+    "ets2_version": "1.62",
+    "cover": "br350b-combo-cover.png",
+    "description": "BR-350B 全球组合地图排序总表（非单个模组），收录 200+ 地图与修复模组，适配 ETS2 1.62，按 Load Order 提供加载顺序、中英文名称与 .scs 文件名对照。",
+    "intro": "BR-350B's COMBO（全球组合地图）当前排序版本为 1.62.3，适配游戏版本 ETS2 1.62，收录 200+ 地图与配套修复模组。\n本页是整套组合地图的加载排序与获取入口。完整模组顺序、中文名、.scs 文件名与下载链接均维护在同一个金山文档在线表格中，历史版本分表也在该链接内切换查看。",
+    "url": "https://www.kdocs.cn/l/ceLeHP6IePnQ",
+    "url_label": "打开金山文档排序表",
+    "dlc_required": "需要对应地图类 DLC（含强制冰岛 DLC 的条目已在表格中标注）",
+    "highlights": [
+      "排序版本 1.62.3",
+      "适配 ETS2 1.62",
+      "200+ 地图与修复模组",
+      "中英文名称与文件名对照",
+      "按 Load Order 顺序加载"
+    ],
+    "caution": "1. 打开金山文档排序表，按 Load Order 编号从上到下加载（1 号放最上面）。\n2. 颜色含义：蓝色=需要自己修改模组版本（方法见表内引导页）；橙色=需要注意备注；黄色=可以选择多个下载方式；紫色=强制冰岛 DLC 的模组。\n3. 所有版本分表都在同一个金山文档链接里，打开后点击表格底部的 1.62.2hotfix3 / 1.62.1 / 27preview1 等标签页即可切换对应版本，部分下载链接需要特殊网络环境。",
+    "changelog": [
+      {
+        "date": "1.1",
+        "version": "27preview1（1.62.3）",
+        "notes": "排序版本 1.62.3 预览更新（27preview1 分表），适配游戏 ETS2 1.62。"
+      },
+      {
+        "date": "12.27",
+        "version": "1.62.2",
+        "notes": "排序更新至 1.62.2 版本分表。"
+      },
+      {
+        "date": "12.16",
+        "version": "1.62.1",
+        "notes": "排序更新至 1.62.1 版本分表。"
+      }
+    ]
+  },
   "mods": [
     {
       "slug": "the-eastern-steppe-zh",
